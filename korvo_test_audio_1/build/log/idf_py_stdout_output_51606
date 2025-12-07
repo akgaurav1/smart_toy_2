@@ -1,0 +1,153 @@
+Command: /home/gaurav/.espressif/python_env/idf5.5_py3.12_env/bin/python /home/gaurav/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/korvo_test_audio_1.elf /home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader/bootloader.elf -m '/home/gaurav/.espressif/python_env/idf5.5_py3.12_env/bin/python' '/home/gaurav/esp/esp-idf/tools/idf.py'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x158c
+load:0x403c8700,len:0xd24
+load:0x403cb700,len:0x2f34
+entry 0x403c8924
+[0;32mI (24) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (25) boot: compile time Dec  7 2025 13:01:58[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.3[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (36) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00004000[0m
+[0;32mI (63) boot:  1 otadata          OTA data         01 00 0000d000 00002000[0m
+[0;32mI (70) boot:  2 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (76) boot:  3 ota_0            OTA app          00 10 00010000 00290000[0m
+[0;32mI (83) boot:  4 model            Unknown data     01 82 002a0000 00500000[0m
+[0;32mI (89) boot: End of partition table[0m
+[0;32mI (93) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=1a9b4h (108980) map[0m
+[0;32mI (119) esp_image: segment 1: paddr=0002a9dc vaddr=3fc9aa00 size=05524h ( 21796) load[0m
+[0;32mI (124) esp_image: segment 2: paddr=0002ff08 vaddr=40378000 size=00110h (   272) load[0m
+[0;32mI (124) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=8654ch (550220) map[0m
+[0;32mI (227) esp_image: segment 4: paddr=000b6574 vaddr=40378110 size=128a0h ( 75936) load[0m
+[0;32mI (244) esp_image: segment 5: paddr=000c8e1c vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (252) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (252) boot: Disabling RNG early entropy source...[0m
+[0;32mI (262) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (263) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (263) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (265) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (269) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (273) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (277) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (282) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (287) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (292) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (297) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (302) MSPI Timing: PSRAM timing tuning index: 4[0m
+[0;32mI (306) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (309) esp_psram: Speed: 80MHz[0m
+[0;32mI (312) cpu_start: Multicore app[0m
+[0;32mI (613) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (622) cpu_start: Pro cpu start user code[0m
+[0;32mI (622) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (622) app_init: Application information:[0m
+[0;32mI (622) app_init: Project name:     korvo_test_audio_1[0m
+[0;32mI (627) app_init: App version:      4ff8873-dirty[0m
+[0;32mI (632) app_init: Compile time:     Dec  7 2025 13:01:54[0m
+[0;32mI (637) app_init: ELF file SHA256:  2de536bdc...[0m
+[0;32mI (641) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (645) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (649) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (653) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (657) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (663) heap_init: At 3FCA0CC8 len 00048A48 (290 KiB): RAM[0m
+[0;32mI (669) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (674) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (679) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (686) spi_flash: detected chip: gd[0m
+[0;32mI (689) spi_flash: flash io: dio[0m
+[0;33mW (692) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (704) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (710) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (717) main_task: Started on CPU0[0m
+[0;32mI (737) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (737) main_task: Calling app_main()[0m
+[0;32mI (737) wake_word_example: ESP32-S3-Korvo-2 Wake Word Detection Example[0m
+[0;32mI (747) wake_word_example: Target wake phrase: Hi ESP[0m
+[0;32mI (747) wake_word_example: Waiting for wake word detection...[0m
+[0;32mI (757) ADC_BTN: Calibration scheme version is Curve Fitting[0m
+[0;32mI (757) ADC_BTN: Calibration Success[0m
+[0;33mW (767) i2c_bus_v2: I2C master handle is NULL, will create new one[0m
+[0;32mI (777) DRV8311: ES8311 in Slave mode[0m
+[0;32mI (787) DRV8311: CFG I2S: mode = 3, bits = 1, fmt = 0, samples = 7[0m
+[0;32mI (797) ES7210: ES7210 in Slave mode[0m
+[0;32mI (807) ES7210: Enable ES7210_INPUT_MIC1[0m
+[0;32mI (807) ES7210: Enable ES7210_INPUT_MIC2[0m
+[0;32mI (817) ES7210: Enable ES7210_INPUT_MIC3[0m
+[0;33mW (817) ES7210: Enable TDM mode. ES7210_SDP_INTERFACE2_REG12: 2[0m
+[0;32mI (817) ES7210: config fmt 60[0m
+[0;32mI (827) wake_word_example: Recorder pipeline started[0m
+[0;32mI (827) MODEL_LOADER: The storage free size is 23872 KB[0m
+[0;32mI (827) MODEL_LOADER: The partition size is 5120 KB[0m
+[0;32mI (827) MODEL_LOADER: Successfully load srmodels[0m
+[0;32mI (837) AFE_CONFIG: Set WakeNet Model: wn9_hiesp[0m
+[0;32mI (837) RECORDER_SR: The first wakenet model: wn9_hiesp[0m
+
+
+/********** General AFE (Audio Front End) Parameter **********/
+pcm_config.total_ch_num: 4
+pcm_config.mic_num: 2: [ ch1, ch3 ]
+pcm_config.ref_num: 1: [ ch0 ]
+pcm_config.sample_rate: 16000
+afe_type: SR
+afe_mode: HIGH PERF
+afe_perferred_core: 0
+afe_perferred_priority: 5
+afe_ringbuf_size: 50
+memory_alloc_mode: 3
+afe_linear_gain: 1.0
+debug_init: false
+fixed_first_channel: false
+
+/********** AEC (Acoustic Echo Cancellation) **********/
+aec_init: false
+aec mode: SR_HIGH_PERF
+aec_filter_length: 4
+
+/********** SE (Speech Enhancement, Microphone Array Processing) **********/
+se_init: true, model: BSS
+
+/********** NS (Noise Suppression) **********/
+ns_init: false
+ns model name: WEBRTC
+
+/********** VAD (Voice Activity Detection) **********/
+vad_init: true
+vad_mode: 4
+vad_model_name: NULL
+vad_min_speech_ms: 128
+vad_min_noise_ms: 1000
+vad_delay_ms: 128
+vad_mute_playback: false
+vad_enable_channel_trigger: false
+
+/********** WakeNet (Wake Word Engine) **********/
+wakenet_init: true
+wakenet_model_name: wn9_hiesp
+wakenet_model_name_2: NULL
+wakenet_mode: 0
+
+/********** AGC (Automatic Gain Control) **********/
+agc_init: false
+agc_mode: WEBRTC
+agc_compression_gain_db: 9
+agc_target_level_dbfs: 9
+
+/**************************************************/
+MC Quantized wakenet9: wakeNet9_v1h24_Hi,ESP_3_0.63_0.635, tigger:v4, mode:4, p:0, (Aug 11 2025 15:20:50)
+[0;32mI (1047) AFE: AFE Version: (2MIC_V250113)[0m
+[0;32mI (1047) AFE: Input PCM Config: total 4 channels(2 microphone, 1 playback), sample rate:16000[0m
+[0;32mI (1057) AFE: AFE Pipeline: [input] -> |SE(BSS)| -> |VAD(WebRTC)| -> |WakeNet(wn9_hiesp,)| -> [output][0m
+[0;32mI (1077) wake_word_example: Recorder created successfully[0m
+[0;32mI (1077) wake_word_example: Wake 

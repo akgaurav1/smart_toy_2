@@ -1,0 +1,12 @@
+
+
+1..  If want a custom wakeup word , then that custom wakeup word need to be trained.
+
+#### Option 1: Train a Custom Model (Recommended for Production)
+
+1. **Prepare training data**: Collect audio samples of "Hi Toy" being spoken by different people
+2. **Use ESP-SR training tools**: Follow the ESP-SR documentation for training custom wake word models
+3. **Place model files**: Once trained, place the model files in the appropriate location
+4. **Update configuration**: Modify the wake word configuration in `menuconfig` or `sdkconfig.defaults`
+
+

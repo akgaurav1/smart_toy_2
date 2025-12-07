@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

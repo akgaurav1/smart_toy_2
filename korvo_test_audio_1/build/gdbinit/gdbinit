@@ -1,0 +1,2 @@
+source /home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/gdbinit/symbols
+source /home/gaurav/esp/smart_toy_1/korvo_test_audio_1/build/gdbinit/connect
